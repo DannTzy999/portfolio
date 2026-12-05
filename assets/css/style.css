@@ -1548,6 +1548,7 @@ header .navbar ul li a:hover {
   margin-bottom: 0.8rem;
   font-family: "Poppins", sans-serif;
   line-height: 1.35;
+  text-transform: none;
 }
 .certifications .cert-content .cert-desc,
 .certifications .cert-content .issuer {
@@ -1557,6 +1558,7 @@ header .navbar ul li a:hover {
   margin-bottom: 1.2rem;
   line-height: 1.6;
   font-family: "Poppins", sans-serif;
+  text-transform: none;
 }
 .certifications .cert-content .cert-date {
   font-size: 1.35rem;
@@ -1564,6 +1566,7 @@ header .navbar ul li a:hover {
   font-weight: 400;
   margin-top: auto;
   font-family: "Poppins", sans-serif;
+  text-transform: none;
 }
 @media (max-width: 850px) {
   .certifications .box-container {
